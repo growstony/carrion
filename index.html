@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Обзор игры Carrion</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Sixtyfour+Convergence&display=swap');
+    </style>
+</head>
+<body>
+    <nav>
+        <h1>CARRION</h1>
+        <div>
+            <a href="#about-game" class="a1">Информация</a>
+            <a href="#locations" class="a2">Локации</a>
+            <a href="#evolution" class="a3">Эволюция</a>
+            <a href="#abilities" class="a4">Способности</a>
+            <a href="#dangers">Угрозы</a>
+        </div>
+    </nav>
+
+    <header>
+        <img src="img/main.jpg" alt="main">
+    </header>
+
+    <main>
+        <section id="about-game">
+            <h1>Об игре</h1>
+            <p><strong>Carrion</strong> — это «реверсивный хоррор» 2020 года, где игрок управляет аморфным красным монстром с щупальцами, цель которого — сбежать из секретной лаборатории. Игра представляет собой 2D-метроидванию, фокусирующуюся на уничтожении людей, стелсе, эволюции способностей монстра и решении головоломок.</p>
+            <p><strong>Авторы игры</strong>:</p>
+            <ul>
+                <li>Себастьян Крошкивич (Sebastian Krośkiewicz) — программирование, графика, режиссура.</li>
+                <li>Кшиштоф Хомицки (Krzysztof Chomicki) — дизайнер уровней.</li>
+                <li>Издатель — Devolver Digital</li>
+            </ul>
+            <picture>
+                <source srcset="img/mobile-title-bottom.png" media="(max-width: 480px)">
+                <img src="img/title-img-bottom.png" alt="decor" loading="lazy">
+            </picture>
+        </section>
+        <section id="locations">
+            <h1>Локации</h1>
+            <article>
+                <p><strong>Лаборатории</strong>: Это обучающая геймплейная зона, где игрок впервые учится управлять существом: хватать людей щупальцами, разрушать простые преграды и использовать вентиляционные шахты для перемещения. Здесь враги слабые, а уровни построены так, чтобы показать базовые механики и дать почувствовать рост силы.</p>
+                <img src="img/lab.png" alt="lab_img" loading="lazy">
+                <p><strong>Промышленный сектор</strong>: Делает геймплей более опасным и «вертикальным»: появляются механизмы, дробилки, паровые системы и тесные коридоры, где важно быстро менять форму и использовать маскировку в биомассе. Игрок чаще сталкивается с ситуациями, где нужно не просто атаковать, а грамотно обходить угрозы и использовать окружение.</p>
+                <img src="img/prom.jpg" alt="prom_img" loading="lazy">
+                <p><strong>Исследовательский центр</strong>: Усложняет игру за счёт умных противников и систем наблюдения: турели, камеры и вооружённые отряды заставляют действовать скрытно и разрушать инфраструктуру перед атакой. Здесь активно используются способности контроля, отвлечения и точечного устранения целей.</p>
+                <img src="img/res.jpg" alt="res_img" loading="lazy">
+                <p><strong>Закрытые зоны</strong>: Это финальный и самый напряжённый этап, где враги максимально сильные, а пространство часто ограничено и насыщено защитными системами. В этой части геймплей превращается в комбинацию агрессии и тактики, где нужно использовать весь набор способностей без ошибок.</p>
+                <img src="img/end.png" alt="end_img" loading="lazy">
+            </article>
+            <picture>
+                <source srcset="img/mobile-title-bottom.png" media="(max-width: 480px)">
+                <img src="img/title-img-bottom.png" alt="decor" loading="lazy">
+            </picture>
+        </section>
+        <section id="evolution">
+            <h1>Этапы эволюции</h1>
+            <article class="article-2">
+                <p><span><strong>Маленькая форма</strong></span><br>стартовое состояние существа. Оно компактное, быстрое и отлично подходит для скрытного перемещения через вентиляции и узкие проходы. Основной упор здесь на избегание опасностей и первые атаки на слабых противников.</p>
+                <p><span><strong>Средняя форма</strong></span><br>промежуточная стадия, где монстр заметно увеличивается и получает больше щупалец. Он уже способен активно вступать в бой, хватать нескольких врагов одновременно и ломать более прочные преграды, но всё ещё сохраняет подвижность.</p>
+                <p><span><strong>Большая форма</strong></span><br>финальное состояние, в котором существо становится огромным и крайне разрушительным. Оно легко справляется с тяжело вооружёнными солдатами, уничтожает укреплённые объекты и доминирует над всей охраной комплекса, теряя часть скрытности ради чистой силы.</p>
+            </article>
+            <picture>
+                <source srcset="img/mobile-title-bottom.png" media="(max-width: 480px)">
+                <img src="img/title-img-bottom.png" alt="decor" loading="lazy">
+            </picture>
+        </section>
+        <section id="abilities">
+            <h1>Способности</h1>
+            <article class="article-2">
+                <p><span><strong>Щупальца</strong></span><br>базовый инструмент монстра. Они используются для захвата людей, разрывания врагов, активации механизмов и разрушения объектов. По мере роста существа щупалец становится больше, что позволяет атаковать сразу несколько целей и быстрее справляться с группами противников.</p>
+                <p><span><strong>Контроль разума</strong></span><br>более тактическая способность, позволяющая временно подчинять людей. С её помощью можно открывать двери, отключать системы безопасности или устраивать диверсии изнутри, не раскрывая себя напрямую.</p>
+                <p><span><strong>Паутина</strong></span><br>способность для перемещения и контроля пространства. Она позволяет фиксировать врагов или объекты, ограничивать их движение и создавать безопасные маршруты для прохода через опасные зоны. В бою и стелсе она даёт монстру больше контроля над окружением.</p>
+            </article>
+            <picture>
+                <source srcset="img/mobile-title-bottom.png" media="(max-width: 480px)">
+                <img src="img/title-img-bottom.png" alt="decor" loading="lazy">
+            </picture>
+        </section>
+        <section id="dangers">
+            <h1>Угрозы</h1>
+            <article>
+                <p><strong>Охрана</strong>: Это обычные вооружённые люди, которые составляют основную массу противников. В начале они уязвимы и легко уничтожаются, но со временем появляются более подготовленные отряды с щитами и тяжёлым оружием, из-за чего прямые атаки становятся рискованнее.</p>
+                <img src="img/security.jpg" alt="security_img" loading="lazy">
+                <p><strong>Турели</strong>: Стационарные системы защиты, которые создают зоны запрета. Они наносят постоянный урон и ограничивают передвижение, поэтому игроку приходится либо быстро их уничтожать, либо обходить через вентиляции и альтернативные маршруты.</p>
+                <img src="img/turret.png" alt="turret_img" loading="lazy">
+                <p><strong>Роботы</strong>: самые опасные противники среди перечисленных. Они не поддаются страху, часто обладают высокой прочностью и мощным вооружением, а также хорошо реагируют на перемещения монстра, заставляя действовать более осторожно и использовать окружение.</p>
+                <img src="img/robot.jpg" alt="robot_img" loading="lazy">
+            </article>
+            <picture>
+                <source srcset="img/mobile-title-bottom.png" media="(max-width: 480px)">
+                <img src="img/title-img-bottom.png" alt="decor" loading="lazy">
+            </picture>
+        </section>
+        <section>
+            <h1>Регистрация</h1>
+            <form>
+                <label for="name"> Имя:</label>
+                <input type="name" placeholder="Сергей">
+                <label for="email"> Почта:</label>
+                <input type="email" placeholder="sergey@gmail.com">
+                <label for="password"> Пароль:</label>
+                <input type="password" placeholder="s3rg31">
+                <button>Отправить</button>
+            </form>
+            <picture>
+                <source srcset="img/mobile-title-bottom.png" media="(max-width: 480px)">
+                <img src="img/title-img-bottom.png" alt="decor" loading="lazy">
+            </picture>
+        </section>
+    </main>
+
+    <footer>
+        <h2>&copy; Carrion 2026</h2>
+        <a href="https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwiiicnipJCUAxVNFRAIHRZJHGIQFnoECCUQAQ&url=https%3A%2F%2Fstore.steampowered.com%2Fapp%2F953490%2FCARRION%2F%3Fl%3Drussian&usg=AOvVaw3c6kjVEkN3eSCEfi2Tx0Ds&opi=89978449">Перейти к игре</a>
+    </footer>
+</body>
